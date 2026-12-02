@@ -3,7 +3,7 @@
 %Wrap all of this in a function with parameters for
 %Signal, SNR, frame count and dimensions of plate
 
-function animation = PlateHeatMap(signal, width, height, frames, N, impulse_row, impulse_column)
+function animation = PlateHeatMap(signal, width, height, frames, N, impulse_row, impulse_column,Show)
 
 %How many frames in animation 
 
@@ -197,6 +197,13 @@ end
 
 AWGN_signal = noise+smoothed_matrix;
 
+if (not(strcmp(Show,'Show')))
+
+    animation = AWGN_signal;
+    return;
+
+end
+
 map = surf(x,y,AWGN_signal(:,:,1));
 
 %Remove boundary colour
@@ -211,7 +218,7 @@ zlim([min(AWGN_signal,[],'all') max(AWGN_signal,[],'all')]);
 ylabel 'Y Axis'
 xlabel 'X Axis'
 zlabel 'Magnitude'
-clim([min(signal),max(signal)])
+clim([min(AWGN_signal,[],'all') max(AWGN_signal,[],'all')])
 title("Acoustic Signal Animation")
 
 colorbar
