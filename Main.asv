@@ -1,0 +1,318 @@
+SensorArray(10,20,[1,5,7],[3,7,6]);
+%%
+imp = ImpulseMatrix(10,10,1,5,5,2000); %[output:18e07b4f] %[output:3ab7c8b5] %[output:37718006] %[output:49241dc0] %[output:4ba8a300] %[output:5235fe7b] %[output:4a2d477f] %[output:496fd062] %[output:01ba19db] %[output:8543da31] %[output:45638853] %[output:1750f90f] %[output:9bd7d532] %[output:1e81744e] %[output:99423ea8] %[output:3bc4ad6e] %[output:881a6fb2] %[output:78281356] %[output:1c128fc4] %[output:6348afaa] %[output:4b66ad81] %[output:682441e7] %[output:662fd273] %[output:2357e708] %[output:997a0eea] %[output:8a5c5cf4] %[output:4a0f853c] %[output:3c1b3249] %[output:010d5738] %[output:2ef6f61d] %[output:58a79352] %[output:07df2e33] %[output:23dc3a0f] %[output:0db00ce6] %[output:855999d5] %[output:2a29aaf4] %[output:22491af5] %[output:197b31e8] %[output:513beebc] %[output:1400370a] %[output:46d5a72e] %[output:94239b31] %[output:7a947c9d] %[output:9661aa7e] %[output:019b8e39] %[output:6cec5923] %[output:2c54eef6] %[output:1d64f93f] %[output:08a42ee9] %[output:8c80bccd] %[output:375ddd06] %[output:46c86664] %[output:7ae46a7b] %[output:248a636c] %[output:71ca7f36] %[output:37c9be91] %[output:02ba1583] %[output:68bcf3f1] %[output:880ca1a1] %[output:3171953a] %[output:391053be] %[output:655cd0ce] %[output:58a57419] %[output:04de5d54] %[output:9811fede] %[output:9b6dec23] %[output:43db1abd] %[output:28fe4704] %[output:0ace778a] %[output:2167a78f] %[output:684dde9c] %[output:7537a26e] %[output:426f819b] %[output:610404a6] %[output:6e8ad008] %[output:8bae2193] %[output:106840b6] %[output:182a1bdc] %[output:84b09f7d] %[output:8545df19] %[output:4d5ee571] %[output:167a9dd1] %[output:5042721e] %[output:7f9a302b] %[output:10b728ef] %[output:844d7080] %[output:448cfdd9] %[output:54553517] %[output:807a828a] %[output:5eb24a20] %[output:4f377d1f] %[output:1401a233] %[output:5d72abb8] %[output:3ff7d190] %[output:0041b99d] %[output:05ecf2aa] %[output:578a47cd] %[output:5c398050] %[output:0c26daa1] %[output:9c035d6c]
+%%
+area = surf(imp)
+
+for frame = 1:1:size(imp,3)
+
+    area.ZData = imp(:,:,frame);
+    drawnow;
+
+end
+
+%[appendix]{"version":"1.0"}
+%---
+%[metadata:view]
+%   data: {"layout":"onright"}
+%---
+%[output:18e07b4f]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"616"}}
+%---
+%[output:3ab7c8b5]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"616"}}
+%---
+%[output:37718006]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:49241dc0]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:4ba8a300]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:5235fe7b]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:4a2d477f]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:496fd062]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:01ba19db]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:8543da31]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:45638853]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:1750f90f]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:9bd7d532]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:1e81744e]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:99423ea8]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:3bc4ad6e]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:881a6fb2]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:78281356]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:1c128fc4]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:6348afaa]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:4b66ad81]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:682441e7]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:662fd273]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:2357e708]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:997a0eea]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:8a5c5cf4]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:4a0f853c]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:3c1b3249]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:010d5738]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:2ef6f61d]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:58a79352]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:07df2e33]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:23dc3a0f]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:0db00ce6]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:855999d5]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:2a29aaf4]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:22491af5]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:197b31e8]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:513beebc]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:1400370a]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:46d5a72e]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:94239b31]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:7a947c9d]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:9661aa7e]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:019b8e39]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:6cec5923]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:2c54eef6]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:1d64f93f]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:08a42ee9]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:8c80bccd]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:375ddd06]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:46c86664]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:7ae46a7b]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:248a636c]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:71ca7f36]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:37c9be91]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:02ba1583]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:68bcf3f1]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:880ca1a1]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:3171953a]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:391053be]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:655cd0ce]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:58a57419]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:04de5d54]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:9811fede]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:9b6dec23]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:43db1abd]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:28fe4704]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:0ace778a]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:2167a78f]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:684dde9c]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:7537a26e]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:426f819b]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:610404a6]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:6e8ad008]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:8bae2193]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:106840b6]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:182a1bdc]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:84b09f7d]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:8545df19]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:4d5ee571]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:167a9dd1]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:5042721e]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:7f9a302b]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:10b728ef]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:844d7080]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:448cfdd9]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:54553517]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:807a828a]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:5eb24a20]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:4f377d1f]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:1401a233]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"624"}}
+%---
+%[output:5d72abb8]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"632"}}
+%---
+%[output:3ff7d190]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"632"}}
+%---
+%[output:0041b99d]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"632"}}
+%---
+%[output:05ecf2aa]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"632"}}
+%---
+%[output:578a47cd]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"632"}}
+%---
+%[output:5c398050]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"632"}}
+%---
+%[output:0c26daa1]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"632"}}
+%---
+%[output:9c035d6c]
+%   data: {"dataType":"textualVariable","outputData":{"name":"max_length","value":"632"}}
+%---

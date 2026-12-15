@@ -5,14 +5,32 @@
 
 function result = ImpulseMatrix(plateWidth,plateHeight,plateDepth,receiverRow, receiverColumn, sampleRate)
 
-%Initialise a matrix of zeros for each row and column in the plate
-
-result = zeros(plateHeight,plateWidth,sampleRate*2);
-
 %Create a plate object using the given parameters
 
 plate = [plateWidth,plateHeight,plateDepth];
 
+%Store a variable to track the size of the biggest impulse response on the
+%plate
+
+max_length = 0; 
+
+%Iterate over every space
+
+for row = 1:1:plateHeight
+    for column = 1:1:plateWidth
+
+        %Store the max length as the comparison between the current max
+        %length and the length of current response, size(response,2)
+        %returns the sample length of response
+
+        max_length = max(size(acousticRoomResponse(plate,[column,row,plateDepth],[receiverColumn,receiverRow,plateDepth],SampleRate=sampleRate),2),max_length);
+
+    end
+end
+
+%Initialise a matrix of zeros for each row and column in the plate 
+
+result = zeros(plateHeight,plateWidth,max_length);
 %Iterate through every transmitter position and generate an impulse
 %response to the receiver
 
