@@ -32,11 +32,32 @@ signal_length = length(signal);
 
 result = zeros(1,signal_length);
 
-int_delays = round(delays);
+int_delays = abs(round(delays));
+
+%If delays are negative then run the negative delay code
+
+if delays < 0 
+
+    for sample = 1:1:(signal_length-1-int_delays)
+
+        %Sample needs to only consider (signal_length - delays) number of samples, so iterate between delays : length
+        %MATLAB starts at 1 index so add 1 to result indexing
+        %To check from start of signal look at current sample+1 and subtract
+        %the offset (delays)
+
+        result(sample) = signal(int_delays+sample);
+
+    end
+    
+    delayedSignal = result;
+
+    return
+
+else
 
 %Iterate over the remaining length of the signal length
 
-for sample = int_delays:1:signal_length
+for sample = int_delays:1:signal_length-1
 
     %Sample needs to only consider (signal_length - delays) number of samples, so iterate between delays : length
     %MATLAB starts at 1 index so add 1 to result indexing
@@ -50,5 +71,7 @@ end
 %return the result in delayedSignal
 
 delayedSignal = result;
+
+end
 
 end
