@@ -1,0 +1,30 @@
+room = [40,40,1];
+
+impulse = [5, 20, 0.5];
+
+imp1 = acousticRoomResponse(room,impulse,[20,20,0.5],SampleRate=10000);
+imp2 = acousticRoomResponse(room,impulse,[10,10,0.5],SampleRate=10000);
+imp3 = acousticRoomResponse(room,impulse,[30,10,0.5],SampleRate=10000);
+%%
+room = [40,40,1];
+
+TX = [5, 20, 0.5];
+
+RXrows = [20 30 10];
+RXcolumns = [20 10 10];
+RXdepths = [0.5 0.5 0.5];
+
+result = TDOAsignals(room,TX,RXrows,RXcolumns,RXdepths,10000);
+
+result2 = Ch3TDOA(resul)
+%%
+R21 = 343*(344/10000);
+R31 = 343*(88/10000);
+
+
+
+%[appendix]{"version":"1.0"}
+%---
+%[metadata:view]
+%   data: {"layout":"onright"}
+%---

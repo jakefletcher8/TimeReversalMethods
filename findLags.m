@@ -1,4 +1,4 @@
-function direction = DirectionOfArrival(receivedSignals)
+function direction = findLags(receivedSignals)
 
     %If the vector is only one receiver just return 0 cause there is no
     %delay between a receiver and itself
@@ -33,11 +33,15 @@ function direction = DirectionOfArrival(receivedSignals)
 
     plot(referenceSignal)
 
+    xlabel 'Sample'
+
+    title("Reference Signal")
+
     for receiver = 2:1:receiverCount
 
         %Compute the cross correlation
 
-        GCC = xcorr(referenceSignal,receivedSignals(receiver,:));
+        [GCC, lags] = xcorr(referenceSignal,receivedSignals(receiver,:));
 
         %Find the sample value for max correlation in the GCC
 
@@ -61,32 +65,25 @@ function direction = DirectionOfArrival(receivedSignals)
     
         figure(receiver);
 
-        plot(GCC)
+        subplot(2,1,1)
+
+        plot(receivedSignals(receiver,:))
+
+        xlabel 'Sample'
+
+        title("Compared Signal")
+
+        subplot(2,1,2)
+
+        plot(lags,GCC)
+
+        xlabel 'Lag'
+        title("Cross Correlation")
     
     end
 
     %Store delayVector to the result and return
 
     direction = delayVector;
-
-end
-
-function result = delaysToTimeDifference(delays, fs)
-
-    %Initialise results vector
-
-    result = zeros(1,length(delays));
-
-    %Iterate over every delay and compute the time delay gi
-
-    for delay = 1:1:length(delays)
-
-        %Solve for time by taking number of sample delays / sample rate
-        %  (Hz / (Hz/s)) = (s)
-
-        result(delay) = delays(delay)/fs;
-
-    end
-
 
 end
